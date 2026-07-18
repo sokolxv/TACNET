@@ -1,0 +1,37 @@
+{
+  "name": "tacnet-intel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tactical Network Intelligence (TacNet Intel) - OSINT & Diagnostic CLI",
+  "main": "dist/index.js",
+  "bin": {
+    "tacnet": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm --clean"
+  },
+  "keywords": [
+    "cli",
+    "osint",
+    "network",
+    "diagnostics",
+    "dns",
+    "security",
+    "tactical"
+  ],
+  "author": "TacNet Intelligence Division",
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "gradient-string": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.1",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
