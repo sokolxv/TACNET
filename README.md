@@ -37,7 +37,7 @@ TacNet Intel — это консольный (CLI) инструмент для �
     Клонируй репозиторий:
     code Bash
 
-    git clone https://github.com/your-username/tacnet-intel.git
+    git clone https://github.com/your-username/TACNET.git
     cd tacnet-intel
 
     Установи зависимости:
